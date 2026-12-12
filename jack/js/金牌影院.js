@@ -1,4 +1,4 @@
-import 'assets://js/lib/crypto-js.js';
+﻿import 'https://raw.githubusercontent.com/yescopys/box/main/jack/lib/crypto-js.js';
 const { HOSTS, KEY, USER_AGENT } = {
   HOSTS: [
   "https://www.sizhengxt.com",
